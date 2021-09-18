@@ -14,6 +14,7 @@ Choose your page
 
 # 3. Use content widget code
 `{{widget type="PageBuilderRenderer" identifier="page-builder-identifier"}}`
+![Text editor](https://i.imgur.com/ZNCdTVA.png)
 
 # 4. Use this snippet in the layout `.xml` file 
 
