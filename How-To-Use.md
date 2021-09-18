@@ -24,7 +24,13 @@ Choose your page
                 </arguments>
             </block>
 
-# 5. Call Page Builder in the template `.phtml` file
+# 5. Use this snippet in the template `.phtml` file
+
+        <?= $block->getLayout()
+            ->getBlock('PageBuilderRenderer')
+            ->setIdentifier('page-builder-identifier')
+            ->toHtml(); ?>
+
 
 **Note:**
 * Replace `page-builder-identifier` alias with your actual page builder identifier
