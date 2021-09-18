@@ -13,7 +13,11 @@ Choose your page
 ![Choose widget](https://i.imgur.com/8n7H664.png)
 
 # 3. Use content widget code
-`{{widget type="PageBuilderRenderer" identifier="page-builder-identifier"}}`
+Add this snippet
+
+    {{widget type="PageBuilderRenderer" identifier="page-builder-identifier"}}
+
+Like this
 ![Text editor](https://i.imgur.com/ZNCdTVA.png)
 
 # 4. Use this snippet in the layout `.xml` file 
