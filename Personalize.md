@@ -1,1 +1,2 @@
-# 1. Create your own widget
+# 1. Register module (extension) as a part of Page Builder
+
