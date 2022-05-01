@@ -1,9 +1,10 @@
-**Goomento Page Builder** is a _Free Magento 2 Page Builder Extension_, _Free Magento 2 Landing Page Builder Extension_, allows you to set up your own website in any industry easily by simple dragging and dropping manipulation. Notably, it can reuse your previous templates and sections to customize and redesign with your new creativity. All this process has an absence of coding involvement and configures instantly.
+![Goomento - Free Magento Page Builder Extension](https://i.imgur.com/spx4d9u.png)
 
+# Goomento - The Free Magento Page Builder Extension 
 
-<img alt="Magento 2 Page Builder - Goomento Page Builder" src="https://i.imgur.com/nRQQTuU.jpg" width="700" />
+Goomento allows you to efficiently set up your website by simply dragging and dropping manipulation. Notably, it can reuse your previous content from current or other websites to customize and redesign with your new creativity. All this process has an absence of coding involvement and configures instantly.
 
-Screenshots
+## Screenshots
 
 ![Goomento - The Page Builder Interface](https://i.imgur.com/hiRyX5Y.gif)
 One-click to use
