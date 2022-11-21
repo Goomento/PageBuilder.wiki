@@ -14,7 +14,7 @@ try to reload your browser, It'll go away
 
 ## Missing style on storefront
 
-Goomento stored CSS files in `pub/media/goomento/css`, those files responsible for each content styling, so you can check 
+Goomento stored CSS files in `pub/media/css`, those files responsible for each content styling, so you can check 
 
 - Folder `pub/media/goomento/css` is writable
 - Try to generate the new style, go to `Goomento > Management > Global.Css > Save and Refesh` - Will refresh all global and contents styling
