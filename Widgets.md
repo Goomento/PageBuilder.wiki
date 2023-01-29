@@ -1,4 +1,4 @@
-# Free Widget List
+# 1. Free Widget List
 
 ## Basic pack:
 
@@ -50,3 +50,9 @@
 - Recently Compared Products
 - New Products
 - Orders And Returns
+
+# 2. Private Widget List
+
+## Form builder pack:
+- [Form Builder](https://goomento.com/magento-form-builder)
+- [Multistep Form Builder](https://goomento.com/magento-form-builder)
