@@ -1,5 +1,3 @@
-# Troubleshoot
-
 ## The Page Builder did not display on storefront**
 
 - Make sure that Goomento Page Builder module was enabled, in `Goomento > Configuration > General > Active`
