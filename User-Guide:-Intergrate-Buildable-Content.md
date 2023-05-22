@@ -20,7 +20,7 @@ For permanent deactivating Builder Assistance, you have set the config here to `
 
 ![Permanent deactivating Builder Assistance](https://i.imgur.com/2IBBzIZ.png)
 
-# 2. Use the WYSIWYG widget in any text editor
+## 2. Use the WYSIWYG widget in any text editor
 Open text editor, then select the widget chosen
 ![WYSIWYG Widget](https://i.imgur.com/uMwCbej.png)
 Choose your page
@@ -36,7 +36,7 @@ Add this snippet
 Like this
 ![Text editor](https://i.imgur.com/ZNCdTVA.png)
 
-### 4. Use this snippet in the layout `.xml` file
+## 4. Use this snippet in the layout `.xml` file
 
 ```xml
 <block class="PageBuilderRenderer" name="unique-block-name">
@@ -46,7 +46,7 @@ Like this
 </block>
 ```
 
-### 5. Use this snippet in the template `.phtml` file
+## 5. Use this snippet in the template `.phtml` file
 
 ```php
 <?= $block->getLayout()
