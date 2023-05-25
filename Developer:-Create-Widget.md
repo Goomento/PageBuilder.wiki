@@ -315,7 +315,7 @@ class HelloWorld extends AbstractWidget
      *
      * Retrieve the list of style dependencies the element requires.
      *
-     * @see \Goomento\DocBuilder\EntryPoint::registerStyles()
+     * @see \Company\Module\EntryPoint::registerStyles()
      * @return array
      */
     public function getStyleDepends()
