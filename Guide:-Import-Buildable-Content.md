@@ -1,6 +1,6 @@
 There are 02 ways to import content from other sites
 
-## 1. Use `Data` Tab at Page Builder Edit Page
+## 1. Use `Data` Tab
 
 Copy Content in content box under Data tab in each Page Builder Edit Page
 
