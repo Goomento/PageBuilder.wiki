@@ -8,5 +8,7 @@ Read more
 
 [How to create landing page](https://github.com/Goomento/PageBuilder/wiki/Guide:-Create-Landing-Page)
 
+[Troubleshooting](https://github.com/Goomento/PageBuilder/wiki/Troubleshooting)
+
 ***
 ![Goomento Magento Page Builder](https://i.imgur.com/jVUNmot.gif)
