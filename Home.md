@@ -1,9 +1,12 @@
-# Goomento - The Free Magento Page Builder Extension, allows you to create unique Magento websites, landing pages using advanced animations, custom CSS, responsive designs, and more, without a line of code.
+# Goomento - Magento Page Builder Extension
 
-Goomento is a _Free Magento Page Builder Extension_ that allows you to efficiently set up your website by simply 
-dragging and dropping manipulation. Notably, it can reuse your previous content from current or other websites to 
-customize and redesign with your new creativity. All this process has an absence of coding involvement and configures instantly.
+> You can build and customize every part of the Magento website visually at the builder editor by adding text, images, videos, animations, CSS and more, all with just a few clicks without writing a single line of code.
 
-Goomento is built for **designers**, **developers** and **marketers**, who want to optimize the process of creating and managing the Magento store.
+Read more 
 
-<img alt="Goomento - The Magento Page Builder Extension" src="https://i.imgur.com/zstn8jK.gif" width="900"/>
+[How to create buildable widget](https://github.com/Goomento/PageBuilder/wiki/Developer:-Create-Widget)
+
+[How to create landing page](https://github.com/Goomento/PageBuilder/wiki/Guide:-Create-Landing-Page)
+
+***
+![Goomento Magento Page Builder](https://i.imgur.com/jVUNmot.gif)
