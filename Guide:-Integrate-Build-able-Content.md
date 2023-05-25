@@ -1,4 +1,4 @@
-## 1. Add Buildable Content To CMS Page/Block, Catalog Product/Category 
+## 1. To CMS Page/Block/Product/Category 
 
 Go to specific Magento entity (CMS page/blocks or product ...) editable page
 
@@ -20,7 +20,7 @@ For permanent deactivating Builder Assistance, you have set the config here to `
 
 ![Permanent deactivating Builder Assistance](https://i.imgur.com/2IBBzIZ.png)
 
-## 2. Use the WYSIWYG widget in any text editor
+## 2. Use WYSIWYG widget in any text editor
 Open text editor, then select the widget chosen
 ![WYSIWYG Widget](https://i.imgur.com/uMwCbej.png)
 Choose your page
