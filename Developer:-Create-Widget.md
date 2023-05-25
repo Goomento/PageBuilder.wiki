@@ -190,3 +190,150 @@ class EntryPoint extends BuilderRegister
 }
 
 ```
+# 3. Add JS/CSS
+
+### 3.1 Register CSS
+Create the CSS file `<Module_Folder>/view/frontend/web/css/hello-world.less`
+
+Eg:
+
+```less
+/**
+ * Should wrap widget style in wrapper
+ * Wrapper format .gmt-widget-<unique-name-of-widget>
+ */
+.gmt-widget-hello-world {
+    .hello-world {
+        color: red; // change color of text to red
+    }
+}
+```
+
+Overwrite method `Company\Module\EntryPoint::registerStyles()` then add CSS path
+
+Eg: 
+```php
+namespace Company\Module;
+
+class EntryPoint extends BuilderRegister
+{
+    /**
+     * Add to queue your css files, that can be used by widget or theme later
+     *
+     * @return void
+     */
+    public function registerStyles()
+    {
+        ThemeHelper::registerStyle(
+            'hello-world-css',
+            'Company_Module::css/hello-world.css'
+        );
+    }
+}
+```
+
+### 3.2 Register JS
+
+Create the JS file `<Module_Folder>/view/frontend/web/hello-world.js`, 
+and wrap your function in case of co-work with widget
+
+```javascript
+define([
+    'jquery',
+    'goomento-widget-base',
+], function ($) {
+    'use strict';
+
+    /**
+     * Alert widget
+     */
+    $.widget('goomento.helloWorld', $.goomento.base, {
+        options: {
+            colors: ['red', 'green', 'yellow', 'black']
+        },
+        /**
+         * On initializing widget
+         */
+        _initWidget: function () {
+           // Custom function
+           setInterval(() => {
+                // Get random color from `defaultConfig`
+                let color = this.options.colors[Math.random() * args.colors.length | 0];
+
+                // Changing color
+                this.$element.find('.hello-world').css('color', color);
+            }, 1000);
+        }
+    });
+
+    return $.goomento.helloWorld;
+});
+```
+
+Overwrite method `Company\Module\EntryPoint::registerScripts()` then add JS paths
+
+Eg:
+```php
+namespace Company\Module;
+
+use Goomento\PageBuilder\Helper\ThemeHelper;
+
+class EntryPoint extends BuilderRegister
+{
+    /**
+     * Add to queue your js files, that can be used by widget
+     *
+     * @return void
+     */
+    public function registerScripts()
+    {
+        ThemeHelper::registerScript(
+            'hello-world-js',
+            'Company_Module/js/hello-world'
+        );
+    }
+
+}
+```
+
+### 3.3 Add CSS/JS to Widget for use as dependencies
+
+In case of Widget being used, the CSS or JS will be added automatically into storefront
+. To do that, should add CSS or JS to widget as a dependency.
+
+Eg:
+```php
+namespace Company\Module\Builder\Widgets;
+
+use Goomento\PageBuilder\Helper\ThemeHelper;
+
+class HelloWorld extends AbstractWidget
+{
+    
+    /**
+     * Get style dependencies.
+     *
+     * Retrieve the list of style dependencies the element requires.
+     *
+     * @see \Goomento\DocBuilder\EntryPoint::registerStyles()
+     * @return array
+     */
+    public function getStyleDepends()
+    {
+        return ['hello-world-css'];
+    }
+
+    /**
+     * Get script dependencies.
+     *
+     * Retrieve the list of script dependencies the element requires.
+     *
+     *
+     * @return array Element scripts dependencies.
+     */
+    public function getScriptDepends()
+    {
+        return ['hello-world-js'];
+    }
+}
+```
