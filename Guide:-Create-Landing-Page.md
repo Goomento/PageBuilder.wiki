@@ -8,14 +8,34 @@ At menu `Admin panel > Goomento > Pages & Landing Pages` then create a page
 
 Fill the information and click `Save` button
 
-![image](https://github.com/Goomento/PageBuilder/assets/32940422/46bc1430-0bfb-49d7-83bb-ed4595e1b68a)
+![image](https://github.com/Goomento/PageBuilder/assets/32940422/7aedcea4-2713-4c0f-82bc-dedcf69b6b41)
 
-Note: `identifier` must be unique and this is the URI of landing page, eg: https://your-store-url.com/grand-opening-sale
+Note: 
+* `Publish` must be enabled, it allows the page to be accessible.
+* `identifier` must be unique and this is the URI of landing page, eg: https://your-store-url.com/grand-opening-sale
 
 ## 2. Adding the content to page
 
 Click to `Editor` button at top bar to go to Editor page
 
 ![image](https://github.com/Goomento/PageBuilder/assets/32940422/891b3d15-6076-4227-8d9d-09c5cd68650d)
+
+## 3. Add Banner, Product List ... to Landing page
+
+By default, the landing page will looks like this
+
+![image](https://github.com/Goomento/PageBuilder/assets/32940422/ce42a1d7-83e5-40fa-a171-285c750ee27f)
+
+From the left panel, then drag `Banner` widget to center area 
+
+![image](https://github.com/Goomento/PageBuilder/assets/32940422/dddd2dc5-f88d-488d-a37f-76952de49602)
+
+Add more style on text, such as change color of title, increasing font size 
+
+![image](https://github.com/Goomento/PageBuilder/assets/32940422/66976c46-8a62-4944-acb0-35223e07b6cf)
+
+![image](https://github.com/Goomento/PageBuilder/assets/32940422/9ff51ee9-b03e-44a3-a266-f141dea7d3bd)
+
+## 4. Change layout
 
 
