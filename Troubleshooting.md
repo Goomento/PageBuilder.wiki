@@ -22,9 +22,9 @@ choose `Yes` - Will use inline CSS instead
 
 ## Some error logs in console
 
-If you saw some issue which related to these issues, you're good to go:
+If you saw some issue which related to these, you're good to go:
 
-- `Uncaught Error: Script error for "ace/` (can ignore this)
-- `[Report Only] Refused to frame 'https://www.google.com/' because it violates the following Content Security Policy directive` (can ignore this)
+- `Uncaught Error: Script error for "ace/...`
+- `[Report Only] Refused to frame 'https://www.google.com/' because it violates the following Content Security Policy directive ...`
 
 Something else? [Open An Issue](https://github.com/Goomento/PageBuilder/issues/new) or [Contact Us](https://goomento.com/contact-us)
