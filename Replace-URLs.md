@@ -1,6 +1,4 @@
-Migrate from old site requires to change the URL to the new one, this can be effected to Images, Links, Video ... etc.
-
-This action also considers after importing data from other sites
+Migrate from old site or import content from other sites requires to change the URL to the new one, this can be effected to Images, Links, Video ... etc.
 
 To do that, go to 
 
