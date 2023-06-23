@@ -27,3 +27,5 @@ Note: The importer will download the images from other sites (if placed in impor
 ![Download image configuration](https://i.imgur.com/buRoJNI.png)
 
 Otherwise, It will keep the same URL of image
+
+To change the URL in imported content, check this content [Replace URLs](https://github.com/Goomento/PageBuilder/wiki/Replace-URLs)
