@@ -1,3 +1,3 @@
-[Goomento Magento Page Builder Extension](https://goomento.com/)
+[Goomento - Free Magento Page Builder Extension](https://goomento.com/)
 
-[Contact Us Or Request New Features](https://goomento.com/contact-us)
+[Contact Us - Request New Features - Hire Us](https://goomento.com/contact-us)
