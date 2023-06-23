@@ -1,6 +1,6 @@
 Goomento allows to make a tailor made styling of widgets, therefore will be a good fit to your theme,
 
-to do that, create directories inside your theme that will contain the custom files with the following structure.
+To do that, create directories inside your theme that will contain the custom files with the following structure.
 
 ```
 app/design/frontend/<Vendor>/
