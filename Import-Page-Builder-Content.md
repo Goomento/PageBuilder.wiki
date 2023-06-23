@@ -14,11 +14,11 @@ _Note: Data was **base64 encoded** in order to preserve the integrity of data, d
 
 For this case, you need an import file, which is exported via Page Builder Edit Page.
 
-![Export the Page Builder Content](https://i.imgur.com/o6BcqHH.png)
+![Export the Magento Page Builder Content](https://i.imgur.com/o6BcqHH.png)
 
 Then pass it to **Importer**, click on **Import button** then wait a few seconds.
 
-![Import the Page Builder Content](https://i.imgur.com/wDUSU7Y.png)
+![Import the Magento Page Builder Content](https://i.imgur.com/wDUSU7Y.png)
 
 Note: The importer will download the images from other sites (if placed in import file) by following this configuration
 
@@ -27,5 +27,11 @@ Note: The importer will download the images from other sites (if placed in impor
 ![Download image configuration](https://i.imgur.com/buRoJNI.png)
 
 Otherwise, It will keep the same URL of image
+
+## 4. Use **Importer** panel in Editor
+
+Open the `Saved Templates` panel, then open the import panel by following these steps 
+
+![Import the Magento Page Builder Content In Editor](https://github.com/Goomento/PageBuilder/assets/32940422/0a54838e-fc01-4fc2-acfb-437c1ba0a773)
 
 To change the URL in imported content, check this content [Replace URLs](https://github.com/Goomento/PageBuilder/wiki/Replace-URLs)
