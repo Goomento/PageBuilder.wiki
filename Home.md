@@ -4,9 +4,9 @@
 
 Read more 
 
-[How to create buildable widget](https://github.com/Goomento/PageBuilder/wiki/Developer:-Create-Widget)
+[How To Create Widget](https://github.com/Goomento/PageBuilder/wiki/Create-Page-Builder-Widget)
 
-[How to create landing page](https://github.com/Goomento/PageBuilder/wiki/Guide:-Create-Landing-Page)
+[How To Create Magento Landing Page](https://github.com/Goomento/PageBuilder/wiki/Create-Magento-Landing-Page)
 
 [Troubleshooting](https://github.com/Goomento/PageBuilder/wiki/Troubleshooting)
 
