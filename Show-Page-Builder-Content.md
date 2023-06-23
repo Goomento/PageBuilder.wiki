@@ -1,6 +1,6 @@
-## 1. To CMS Page/Block/Product/Category 
+## 1. At CMS Page/Block, Product, Category 
 
-Go to specific Magento entity (CMS page/blocks or product ...) editable page
+Go to specific Magento entity (CMS page/blocks or product ...) management page
 
 ![Use the Goomento Builder Assistant](https://i.imgur.com/CeSYeBL.png)
 
