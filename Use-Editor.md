@@ -1,4 +1,4 @@
-## 1. Enter Editor 
+## 1. Open Editor 
 
 > There are a few aways to enter Editor 
 
@@ -18,12 +18,16 @@ To exit Editor, click this button will close Editor
 
 ## 2. Layout
 
-Goomento provides 03 particular areas for edit and control view
+Goomento provides 04 particular areas for edit and control view
 
-![Magento Page Builder Panel](https://goomento.com/media/wysiwyg/blog/Goomento-Panel.png)
+![Magento Page Builder Panel](https://github.com/Goomento/PageBuilder/assets/32940422/ef53f96c-9cd4-42d7-a410-9a5a94fc5199)
 
-**Widgets panel:** Showing registered widgets, each one can drag and drop to build your Magento store.
+**Widget panel:** Showing registered widgets, each one can drag and drop to build your Magento store
 
-**Controls bar:** Contains buttons and functions that can control the view, such as view in **Mobile** or **Tablet**.
+**Drop area:** Drag widget from _Widget panel_ to drop here to build your Magento store
 
-**Navigation panel:** To navigate the current editing widget in among of others.
+**Control bar:** Contains buttons and functions that can control the view, such as view in **Mobile** or **Tablet**
+
+**Navigation:** To navigate the current editing widget in among of others
+
+### 3. Widget panel
