@@ -60,4 +60,38 @@ Note: Right-click the navigation item in the right also work as the same result
 <img alt="Right click navigation item" src="https://github.com/Goomento/PageBuilder/assets/32940422/45f7e9bf-3232-4279-a87f-50a674006c7b"  width="200">
 </p>
 
+## 4. History And Revision 
+
+Easy to undo/redo by using the History panel - shortcut `(⌘ + Shift + H)` or revert the change in the long time ago using Revision panel - shortcut `(⌘ + H)`. Both panels can open by click button in `Control bar`
+
+![History - Revision control](https://goomento.com/media/wysiwyg/blog/Goomento-Revision-Controls_1.gif)
+
+## 5. Preview In Mobile, Tablet and Desktop 
+
+When you’re ready to preview your page, click on the eye icon on the bottom `Control bar`.
+
+<p align="center" width="100%">
+<img alt="Click preview button" src="https://github.com/Goomento/PageBuilder/assets/32940422/aba1f659-c037-4e68-8414-3506618af792"  width="300">
+</p>
+
+Your content will be displayed on three different devices: desktop, tablet, and mobile. You can also change all of the settings for each device by click on the device button - shortcut `(⌘ + Shift + M)`
+
+<p align="center" width="100%">
+<img alt="Preview in tablet & mobile" src="https://goomento.com/media/wysiwyg/blog/Goomento-Responsive.gif"  width="500">
+</p>
+
+## 6. Add Saved template
+
+Goomento allowed reuse saved template which created before or imported from somewhere, to use it, open the Template panel, click on folder icon in `drop area` or shortcut `(⌘ + Shift + L)`
+
+<p align="center" width="100%">
+<img alt="Open saved template" src="https://github.com/Goomento/PageBuilder/assets/32940422/b4146d74-deac-4eec-992e-33670b64cb34"  width="500">
+</p>
+
+Select the template and click to `Insert` button 
+
+<img width="1494" alt="image" src="https://github.com/Goomento/PageBuilder/assets/32940422/4270bbaa-8b25-4d5c-b94f-6711024645c1">
+
+
+
 
