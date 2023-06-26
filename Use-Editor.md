@@ -34,7 +34,7 @@ Goomento provides 04 particular areas for edit and control view
 
 `Navigation:` To navigate the current editing widget in among of others, to open click `(⌘ + I)` or `(Ctrl + I)`
 
-## 3. Drag and Drop
+## 3. Drag And Drop
 
 Simply drag an instance of a widget from `Widget panel` to the `Drop area` and customize it to your needs.
 
@@ -80,7 +80,7 @@ Your content will be displayed on three different devices: desktop, tablet, and 
 <img alt="Preview in tablet & mobile" src="https://goomento.com/media/wysiwyg/blog/Goomento-Responsive.gif"  width="500">
 </p>
 
-## 6. Add Saved template
+## 6. Add Saved Template
 
 Goomento allowed reuse saved template which created before or imported from somewhere, to use it, open the Template panel, click on folder icon in `drop area` or shortcut `(⌘ + Shift + L)`
 
