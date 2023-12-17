@@ -31,8 +31,6 @@
 - Banner Slider (Carousel)
 - Image Slider (Carousel)
 - Testimonial
-- Call To Action (CTA)
-- Popup (Set section as a popup/modal)
 - Facebook Like + Comment
 - Facebook Pages + Post + Video
 - Navigation (Menu)
