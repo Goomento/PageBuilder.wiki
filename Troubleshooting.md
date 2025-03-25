@@ -29,6 +29,12 @@ If you saw some issue which related to these, you're good to go:
 - `Uncaught Error: Script error for "ace/...`
 - `[Report Only] Refused to frame 'https://www.google.com/' because it violates the following Content Security Policy directive ...`
 
+These issues won't causing any issue to Editor
+
+
+***
+
+
 # Backend Inspection 
 > Anyone with programming knowledge can read code and debug 
 
@@ -51,7 +57,7 @@ Goomento saved logs into 02 files
 * `var/log/pagebuilder/debug.log`: It records every hit on rendering content or common usage
 * `var/log/pagebuilder/error.log`: Error will be written into this file, regardless config `Goomento > Configuration > Editor > Debug Mode`
 
+Developer need to collect these log files to investigate the issue 
 
-These issues won't causing any issue to Editor
 
 Something else? [Open An Issue](https://github.com/Goomento/PageBuilder/issues/new) or [Contact Us](https://goomento.com/contact-us)
