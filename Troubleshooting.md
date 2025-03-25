@@ -1,3 +1,5 @@
+# Storefront Inspection 
+
 ## 1. The Page Builder did not display on storefront
 
 - Make sure that Goomento Page Builder module was enabled, in `Goomento > Configuration > General > Active`
@@ -26,6 +28,29 @@ If you saw some issue which related to these, you're good to go:
 
 - `Uncaught Error: Script error for "ace/...`
 - `[Report Only] Refused to frame 'https://www.google.com/' because it violates the following Content Security Policy directive ...`
+
+# Backend Inspection 
+> Anyone with programming knowledge can read code and debug 
+
+## 1. Enable debug mode 
+
+Go to `Goomento > Configuration > Editor > Debug Mode` set to `Yes` 
+
+This action will throw error on the storefront 
+
+## 2. Disable Goomento cache 
+
+> Since Goomento Page Builder serves cache for better experiment, this can causing some issues that storefront does not update regarding new changes that has just made
+
+Go to `System > Tools > Cache Management` then disable `Pagebuilder Frontend` and `Pagebuilder Backend` then give it a try 
+
+## 3. Logs collection 
+
+Goomento saved logs into 02 files 
+
+* `var/log/pagebuilder/debug.log`: It records every hit on rendering content or common usage
+* `var/log/pagebuilder/error.log`: Error will be written into this file, regardless config `Goomento > Configuration > Editor > Debug Mode`
+
 
 These issues won't causing any issue to Editor
 
