@@ -2,9 +2,6 @@
 
 > You can build and customize every part of the Magento website visually at the builder editor by adding text, images, videos, animations, CSS and more, all with just a few clicks without writing a single line of code.
 
-> [!NOTE]  
-> For fully copyright and resources such as main website (https://goomento.com/), subscription products, feel free to contact owner by email <haihv433@gmail.com>
-
 Read more 
 
 [How To Create Widget](https://github.com/Goomento/PageBuilder/wiki/Create-Page-Builder-Widget)
